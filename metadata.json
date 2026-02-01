@@ -1,0 +1,5 @@
+{
+  "name": "Placar Vôlei de Praia 4x4",
+  "description": "Aplicativo para gerenciar torneios de vôlei de praia com 3 equipes de 4 jogadores, limite de 15 pontos e compartilhamento de resultados.",
+  "requestFramePermissions": []
+}
